@@ -23,9 +23,20 @@ A forma como se dá o controle e gestão da vida acadêmica dos docentes, princi
 
 
 Nosso projeto visa solucionar este problema por meio da informatização do sistema de identificação dos alunos e notificação dos pais.
+
 [2.2 Instrução do problema](https://github.com/mcsaa/nome_projeto/wiki/Documento-de-Visao#22-instru%C3%A7%C3%A3o-do-problema)
+
 | O problema seria  | a dificuldade no controle das informações quanto à vida acadêmica dos alunos|
 | ------------- | ------------- |
 | que afeta  | Servidores e alunos.  |
 | cujo impacto é  | Atrasa aulas; Não ter limpezas dos ambientes; Não saber onde está as chaves; |
 | e uma boa solução seria | Uma aplicção web/mobile para cadastro e dos responsáveis.  |
+
+[2.3 Instrução de posição do produto](https://github.com/mcsaa/nome_projeto/wiki/Documento-de-Visao#23-instru%C3%A7%C3%A3o-de-posi%C3%A7%C3%A3o-do-produto)
+
+| Para| o corpo docente e responsáveis |
+| ------------- | ------------- |
+| que  |   |
+| o(a)|   |
+| diferente do | .  |
+| nosso produto|   |
